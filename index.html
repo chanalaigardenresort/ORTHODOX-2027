@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orthodox Celebration 2027 – Agenda &amp; Buffet Dinner Menu</title>
+  <meta name="description" content="Orthodox Christmas Celebration 2027 Agenda & Buffet Dinner Menu at Chanalai Garden Resort (Pool A), 7 January 2027." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cinzel, Playfair Display, Noto Serif Thai/SC + Inter, Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Noto+Serif+Thai:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy-deep: #0B1D3A;
+      --navy-royal: #163260;
+      --crimson: #B22222;
+      --crimson-bright: #C81D25;
+      --gold: #C9A24B;
+      --gold-light: #E4C983;
+      --snow-white: #FAFBFD;
+    }
+
+    body {
+      font-family: 'Inter', 'Prompt', sans-serif;
+      background-color: var(--navy-deep);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(42, 85, 155, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(178, 34, 34, 0.22) 0%, transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(22, 50, 96, 0.6) 0%, transparent 60%),
+        linear-gradient(180deg, #091730 0%, #122B54 50%, #0A1933 100%);
+      background-attachment: fixed;
+      color: var(--navy-deep);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-serif-luxury {
+      font-family: 'Cinzel', 'Playfair Display', 'Noto Serif Thai', 'Noto Serif SC', serif;
+    }
+
+    /* Animated Snowflakes Background Canvas */
+    #snow-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Crisp White Invitation Card with Double Gold Hairline Border */
+    .invitation-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 100%);
+      border: 2px solid var(--gold);
+      box-shadow:
+        0 25px 60px rgba(4, 12, 28, 0.55),
+        inset 0 0 0 6px #FFFFFF,
+        inset 0 0 0 7.5px rgba(201, 162, 75, 0.65);
+      position: relative;
+    }
+
+    /* Gold Ornament Divider with Crimson Diamond */
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .diamond-gold {
+      width: 7px;
+      height: 7px;
+      background-color: var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+    .diamond-crimson {
+      width: 8px;
+      height: 8px;
+      background-color: var(--crimson);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+      box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 3px var(--gold);
+    }
+
+    /* Language & Tab Active States */
+    .lang-btn.active {
+      background: linear-gradient(135deg, #B22222 0%, #C81D25 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(178, 34, 34, 0.35);
+    }
+
+    .nav-tab.active {
+      background: linear-gradient(135deg, #0F254A 0%, #1B3B6F 100%);
+      color: #FFFFFF;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(15, 37, 74, 0.25);
+    }
+
+    /* Countdown Cards */
+    .cd-box {
+      background: linear-gradient(180deg, #0F254A 0%, #173466 100%);
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 6px 16px rgba(15, 37, 74, 0.18);
+    }
+
+    /* Interactive Menu Category Card */
+    .menu-card {
+      transition: all 0.22s ease;
+      border: 1px solid rgba(201, 162, 75, 0.28);
+      background: #FFFFFF;
+    }
+    .menu-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 37, 74, 0.08);
+    }
+
+    /* Special Double-Bordered BBQ Station Frame */
+    .bbq-frame {
+      background: linear-gradient(180deg, #FFFDF9 0%, #FDF6F6 100%);
+      border: 2px solid var(--gold);
+      box-shadow:
+        inset 0 0 0 4px #FFFFFF,
+        inset 0 0 0 5.5px rgba(178, 34, 34, 0.35),
+        0 8px 22px rgba(178, 34, 34, 0.08);
+    }
+    .bbq-frame:hover {
+      box-shadow:
+        inset 0 0 0 4px #FFFFFF,
+        inset 0 0 0 5.5px rgba(178, 34, 34, 0.55),
+        0 12px 28px rgba(178, 34, 34, 0.14);
+      transform: translateY(-2px);
+    }
+
+    /* Modal Visibility */
+    #menu-modal.hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body class="relative antialiased selection:bg-red-100 selection:text-red-900">
+
+  <!-- Animated Snowflakes Canvas -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Festive Corner Ribbons (White-Blue-Red-Gold Inline SVGs) -->
+  <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+    <!-- Top Left Ribbon -->
+    <svg class="absolute -top-2 -left-2 w-36 sm:w-52 opacity-90" viewBox="0 0 220 220" fill="none">
+      <path d="M0 0H180C125 42 75 90 0 165V0Z" fill="#163260"/>
+      <path d="M0 95C62 55 110 22 145 0H168C124 34 72 78 0 132V95Z" fill="#B22222"/>
+      <path d="M0 132C72 78 124 34 168 0H178C132 38 78 85 0 144V132Z" fill="#FAFBFD"/>
+      <path d="M0 144C78 85 132 38 178 0H185C138 42 82 90 0 152V144Z" fill="#C9A24B"/>
+      <circle cx="34" cy="34" r="3" fill="#E4C983"/>
+      <circle cx="62" cy="20" r="2" fill="#FFFFFF" opacity="0.8"/>
+    </svg>
+
+    <!-- Top Right Ribbon -->
+    <svg class="absolute -top-2 -right-2 w-36 sm:w-52 opacity-90 scale-x-[-1]" viewBox="0 0 220 220" fill="none">
+      <path d="M0 0H180C125 42 75 90 0 165V0Z" fill="#163260"/>
+      <path d="M0 95C62 55 110 22 145 0H168C124 34 72 78 0 132V95Z" fill="#B22222"/>
+      <path d="M0 132C72 78 124 34 168 0H178C132 38 78 85 0 144V132Z" fill="#FAFBFD"/>
+      <path d="M0 144C78 85 132 38 178 0H185C138 42 82 90 0 152V144Z" fill="#C9A24B"/>
+      <circle cx="34" cy="34" r="3" fill="#E4C983"/>
+      <circle cx="62" cy="20" r="2" fill="#FFFFFF" opacity="0.8"/>
+    </svg>
+  </div>
+
+  <!-- Sticky Language Switcher Bar -->
+  <nav class="sticky top-0 z-40 px-4 pt-3 pb-2">
+    <div class="max-w-md mx-auto flex justify-center">
+      <div class="inline-flex items-center gap-1 p-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#C9A24B]/60 shadow-lg shadow-slate-950/30" role="tablist" aria-label="Language Switcher">
+        <button onclick="setLanguage('en')" data-lang="en" class="lang-btn active px-3.5 py-1.5 rounded-full text-xs sm:text-sm transition-all text-[#0F254A] hover:bg-slate-100">EN</button>
+        <button onclick="setLanguage('th')" data-lang="th" class="lang-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm transition-all text-[#0F254A] hover:bg-slate-100">ไทย</button>
+        <button onclick="setLanguage('ru')" data-lang="ru" class="lang-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm transition-all text-[#0F254A] hover:bg-slate-100">RU</button>
+        <button onclick="setLanguage('zh')" data-lang="zh" class="lang-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm transition-all text-[#0F254A] hover:bg-slate-100">中文</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Invitation Container -->
+  <main id="top" class="relative z-10 max-w-4xl mx-auto px-3 sm:px-6 pt-3 pb-14">
+    <div class="invitation-card rounded-3xl px-5 py-8 sm:px-10 sm:py-11 md:px-14">
+
+      <!-- ==================== HEADER ==================== -->
+      <header class="text-center mb-8">
+        <!-- Minimal Gold Star / Floral Ornament SVG -->
+        <div class="flex justify-center mb-2.5" aria-hidden="true">
+          <svg class="w-9 h-9 text-[#C9A24B]" viewBox="0 0 48 48" fill="none">
+            <path d="M24 4L27.5 18.5L42 22L27.5 25.5L24 40L20.5 25.5L6 22L20.5 18.5L24 4Z" fill="currentColor" opacity="0.22"/>
+            <path d="M24 6L26.8 19.2L40 22L26.8 24.8L24 38L21.2 24.8L8 22L21.2 19.2L24 6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="24" cy="22" r="2.5" fill="#B22222"/>
+          </svg>
+        </div>
+
+        <!-- Clean Typographic Brand Header -->
+        <p class="font-serif-luxury text-xs sm:text-sm font-bold tracking-[0.28em] text-[#1B3B6F] uppercase">
+          CHANALAI GARDEN RESORT
+        </p>
+        <div class="w-24 h-[1px] bg-[#C9A24B] mx-auto my-2.5"></div>
+
+        <!-- Main Title -->
+        <h1 data-i18n="mainTitle" class="font-serif-luxury text-2xl sm:text-4xl md:text-[42px] font-extrabold tracking-wide text-[#0F254A] leading-tight mt-2">
+          ORTHODOX CELEBRATION 2027
+        </h1>
+
+        <!-- Festive Red Subtitle -->
+        <p data-i18n="subBanner" class="font-serif-luxury text-sm sm:text-lg font-bold tracking-[0.16em] text-[#B22222] uppercase mt-1.5">
+          AGENDA &amp; BUFFET DINNER MENU
+        </p>
+
+        <!-- Ornamental Divider -->
+        <div class="max-w-xs mx-auto my-3.5">
+          <div class="ornament-divider">
+            <span class="diamond-gold"></span>
+            <span class="diamond-crimson"></span>
+            <span class="diamond-gold"></span>
+          </div>
+        </div>
+
+        <!-- Venue & Date Pill -->
+        <div class="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-4 py-1.5 rounded-full bg-[#F3F6FB] border border-[#1B3B6F]/20 text-xs sm:text-sm font-semibold tracking-wider text-[#0F254A]">
+          <span data-i18n="venueInfo">DINNER PARTY • POOL A • 7 JANUARY 2027</span>
+        </div>
+      </header>
+
+      <!-- ==================== LIVE COUNTDOWN TIMER ==================== -->
+      <section aria-label="Countdown to Orthodox Celebration" class="max-w-xl mx-auto mb-8">
+        <div class="rounded-2xl bg-[#F7F9FC] border border-[#C9A24B]/55 p-4 sm:p-5 text-center shadow-sm">
+          <p data-i18n="countdownHeading" class="font-serif-luxury text-xs sm:text-sm font-bold tracking-[0.16em] text-[#B22222] uppercase mb-1">
+            COUNTDOWN TO ORTHODOX DINNER PARTY
+          </p>
+          <p data-i18n="countdownTarget" class="text-[11px] sm:text-xs text-[#4A5E7D] mb-3.5">
+            7 January 2027 · 6:00 PM (Thailand Time, UTC+7)
+          </p>
+
+          <!-- Countdown Grid -->
+          <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-3.5">
+            <div class="cd-box rounded-xl py-2.5 px-1 sm:py-3">
+              <div id="cd-days" class="font-serif-luxury text-2xl sm:text-3xl font-bold text-white tabular-nums">00</div>
+              <div data-i18n="days" class="text-[10px] sm:text-xs uppercase tracking-wider text-[#E4C983] font-semibold mt-0.5">DAYS</div>
+            </div>
+            <div class="cd-box rounded-xl py-2.5 px-1 sm:py-3">
+              <div id="cd-hours" class="font-serif-luxury text-2xl sm:text-3xl font-bold text-white tabular-nums">00</div>
+              <div data-i18n="hours" class="text-[10px] sm:text-xs uppercase tracking-wider text-[#E4C983] font-semibold mt-0.5">HOURS</div>
+            </div>
+            <div class="cd-box rounded-xl py-2.5 px-1 sm:py-3">
+              <div id="cd-minutes" class="font-serif-luxury text-2xl sm:text-3xl font-bold text-white tabular-nums">00</div>
+              <div data-i18n="minutes" class="text-[10px] sm:text-xs uppercase tracking-wider text-[#E4C983] font-semibold mt-0.5">MINS</div>
+            </div>
+            <div class="cd-box rounded-xl py-2.5 px-1 sm:py-3">
+              <div id="cd-seconds" class="font-serif-luxury text-2xl sm:text-3xl font-bold text-white tabular-nums">00</div>
+              <div data-i18n="seconds" class="text-[10px] sm:text-xs uppercase tracking-wider text-[#E4C983] font-semibold mt-0.5">SECS</div>
+            </div>
+          </div>
+
+          <!-- Zero-state Celebratory Message -->
+          <div id="countdown-celebrate" class="hidden py-3 px-2 rounded-xl bg-gradient-to-r from-[#0F254A] via-[#1B3B6F] to-[#0F254A] border border-[#C9A24B]">
+            <p data-i18n="celebrateMsg" class="font-serif-luxury text-lg sm:text-xl font-bold text-[#E4C983]">
+              ✨ Welcome to the Orthodox Celebration! ✨
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION NAVIGATION TABS ==================== -->
+      <div class="flex justify-center mb-8">
+        <div class="inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-2xl sm:rounded-full bg-[#F2F5FA] border border-[#1B3B6F]/15" role="tablist" aria-label="View Filter">
+          <button onclick="setActiveTab('both')" id="tab-both" class="nav-tab active px-4 py-2 rounded-full text-xs sm:text-sm transition-all text-[#0F254A]">
+            <span data-i18n="tabBoth">Agenda &amp; Menu</span>
+          </button>
+          <button onclick="setActiveTab('agenda')" id="tab-agenda" class="nav-tab px-4 py-2 rounded-full text-xs sm:text-sm transition-all text-[#0F254A]">
+            <span data-i18n="tabAgenda">🕒 Agenda</span>
+          </button>
+          <button onclick="setActiveTab('menu')" id="tab-menu" class="nav-tab px-4 py-2 rounded-full text-xs sm:text-sm transition-all text-[#0F254A]">
+            <span data-i18n="tabMenu">🍽️ Buffet Dinner Menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ==================== SECTION 1: ORTHODOX AGENDA ==================== -->
+      <section id="section-agenda" class="mb-10" aria-labelledby="agenda-heading">
+        <div class="text-center mb-6">
+          <h2 id="agenda-heading" data-i18n="agendaTitle" class="font-serif-luxury text-xl sm:text-2xl font-bold tracking-wider text-[#0F254A] uppercase">
+            ORTHODOX AGENDA
+          </h2>
+          <p data-i18n="agendaSubtitle" class="text-xs sm:text-sm font-semibold tracking-widest text-[#B22222] uppercase mt-1">
+            AT DINNER PARTY (POOL A)
+          </p>
+          <div class="max-w-[200px] mx-auto mt-2.5">
+            <div class="ornament-divider">
+              <span class="diamond-gold"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agenda Timeline Container -->
+        <div id="agenda-list" class="max-w-2xl mx-auto divide-y divide-[#C9A24B]/35 rounded-2xl bg-[#FAFBFD] border border-[#C9A24B]/45 px-4 sm:px-7 py-2 shadow-sm">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- Section Divider (Visible when both sections are shown) -->
+      <div id="sections-divider" class="my-10">
+        <div class="ornament-divider">
+          <span class="diamond-gold"></span>
+          <span class="diamond-crimson"></span>
+          <span class="diamond-gold"></span>
+        </div>
+      </div>
+
+      <!-- ==================== SECTION 2: BUFFET DINNER MENU ==================== -->
+      <section id="section-menu" aria-labelledby="menu-heading">
+        <div class="text-center mb-5">
+          <h2 id="menu-heading" data-i18n="menuTitle" class="font-serif-luxury text-xl sm:text-2xl font-bold tracking-wider text-[#0F254A] uppercase">
+            ORTHODOX BUFFET DINNER
+          </h2>
+          <p data-i18n="menuSubtitle" class="text-xs sm:text-sm font-semibold tracking-widest text-[#B22222] uppercase mt-1">
+            BUFFET SELECTION
+          </p>
+          <div class="max-w-[200px] mx-auto mt-2.5">
+            <div class="ornament-divider">
+              <span class="diamond-gold"></span>
+            </div>
+          </div>
+          <p data-i18n="tapHelper" class="text-xs sm:text-sm text-[#4A5E7D] mt-3">
+            🔍 Tap any category to view dishes in large print
+          </p>
+        </div>
+
+        <!-- 2-Column Desktop / 1-Column Mobile Menu Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-9 relative mt-6">
+          <!-- Vertical Gold Divider on Desktop -->
+          <div class="hidden lg:block absolute left-1/2 top-2 bottom-2 w-[1px] -translate-x-1/2 bg-gradient-to-b from-transparent via-[#C9A24B]/60 to-transparent" aria-hidden="true"></div>
+
+          <!-- Left Column: Appetizer + Soup & Bread -->
+          <div id="menu-col-left" class="space-y-6">
+            <!-- Populated dynamically by JS -->
+          </div>
+
+          <!-- Right Column: Main Dish + BBQ Station + Dessert -->
+          <div id="menu-col-right" class="space-y-6">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer class="text-center mt-12 pt-6 border-t border-[#C9A24B]/40">
+        <p data-i18n="footerGreeting" class="font-serif-luxury text-base sm:text-lg font-bold text-[#B22222] mb-2">
+          Merry Orthodox Christmas &amp; Happy New Year 2027
+        </p>
+        <p class="text-xs text-[#4A5E7D] tracking-wide mb-5">
+          Chanalai Garden Resort · Pool A
+        </p>
+
+        <a href="#top" class="inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-[#0F254A] hover:bg-[#1B3B6F] text-white text-xs sm:text-sm font-medium transition-colors shadow-md">
+          <svg class="w-3.5 h-3.5 text-[#E4C983]" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+          </svg>
+          <span data-i18n="backToTop">Back to Top</span>
+        </a>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ==================== LARGE PRINT MODAL ==================== -->
+  <div id="menu-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#071429]/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="handleModalBackdrop(event)">
+    <div class="relative w-full max-w-lg max-h-[85vh] overflow-y-auto rounded-3xl bg-white border-2 border-[#C9A24B] shadow-2xl p-6 sm:p-8 text-[#0F254A]">
+      <!-- Close X -->
+      <button onclick="closeModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-[#F2F5FA] hover:bg-red-50 border border-[#C9A24B]/50 flex items-center justify-center text-xl font-bold text-[#0F254A] hover:text-[#B22222] transition-colors">
+        &times;
+      </button>
+
+      <!-- Modal Header -->
+      <div class="text-center pr-6 sm:pr-0">
+        <div id="modal-icon" class="text-3xl mb-1.5">🍽️</div>
+        <h3 id="modal-title" class="font-serif-luxury text-xl sm:text-2xl font-bold text-[#B22222] tracking-wide uppercase">
+          CATEGORY
+        </h3>
+        <div class="max-w-[160px] mx-auto my-3">
+          <div class="ornament-divider">
+            <span class="diamond-gold"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Large Print Dish List -->
+      <ul id="modal-dishes" class="space-y-3 mt-4 text-base sm:text-lg leading-relaxed text-[#0F254A]">
+        <!-- Populated dynamically -->
+      </ul>
+
+      <!-- Close Button -->
+      <div class="mt-7 text-center">
+        <button onclick="closeModal()" data-i18n="closeBtn" class="px-6 py-2.5 rounded-full bg-gradient-to-r from-[#0F254A] to-[#1B3B6F] text-white text-sm font-semibold shadow-md hover:opacity-95 transition-opacity">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // 1. COMPLETE 4-LANGUAGE TRANSLATION DATA (EN, TH, RU, ZH)
+    const i18n = {
+      en: {
+        ui: {
+          mainTitle: "ORTHODOX CELEBRATION 2027",
+          subBanner: "AGENDA & BUFFET DINNER MENU",
+          venueInfo: "DINNER PARTY • POOL A • 7 JANUARY 2027",
+          countdownHeading: "COUNTDOWN TO ORTHODOX DINNER PARTY",
+          countdownTarget: "7 January 2027 · 6:00 PM (Thailand Time, UTC+7)",
+          days: "DAYS",
+          hours: "HOURS",
+          minutes: "MINS",
+          seconds: "SECS",
+          celebrateMsg: "✨ Welcome to the Orthodox Celebration! ✨",
+          tabBoth: "Agenda & Menu",
+          tabAgenda: "🕒 Agenda",
+          tabMenu: "🍽️ Buffet Dinner Menu",
+          agendaTitle: "ORTHODOX AGENDA",
+          agendaSubtitle: "AT DINNER PARTY (POOL A)",
+          menuTitle: "ORTHODOX BUFFET DINNER",
+          menuSubtitle: "BUFFET SELECTION",
+          tapHelper: "🔍 Tap any category to view dishes in large print",
+          viewLarge: "Large print",
+          highlightTag: "★ Highlight",
+          footerGreeting: "Merry Orthodox Christmas & Happy New Year 2027",
+          backToTop: "Back to Top",
+          closeBtn: "Close"
+        },
+        agenda: [
+          {
+            time: "6:00 PM",
+            text: "Welcome to party, enjoy background music & Opening Buffet Dinner Party",
+            highlight: false
+          },
+          {
+            time: "6:30 – 6:45 PM",
+            text: "Live band on stage",
+            highlight: true
+          },
+          {
+            time: "7:30 – 7:35 PM",
+            text: "Background Music",
+            highlight: false
+          },
+          {
+            time: "7:50 – 8:35 PM",
+            text: "Live band on stage",
+            highlight: true
+          },
+          {
+            time: "9:35 PM – till late",
+            text: "Enjoy drinks to celebrate Orthodox night",
+            highlight: true
+          }
+        ],
+        menu: [
+          {
+            id: "appetizer",
+            col: "left",
+            icon: "🥗",
+            featured: false,
+            title: "APPETIZER",
+            dishes: [
+              "Fried chicken wing segments tossed in barbecue sauce",
+              "Taco: Crispy corn taco, tomato salsa",
+              "Spicy Mango Salad with Crispy Fish",
+              "Beetroot Salad • Coleslaw Salad",
+              "Assorted Leaves, Dressing & Condiments: Green oak, red oak, romaine lettuce, Iceberg lettuce, carrot, sweet corn, onion, cherry tomato, cucumber",
+              "Dressings: French dressing, Thousand Island dressing, Italian dressing and condiments"
+            ]
+          },
+          {
+            id: "soup-bread",
+            col: "left",
+            icon: "🥣",
+            featured: false,
+            title: "SOUP & BREAD",
+            dishes: [
+              "Borscht-soup",
+              "Selection of Breads: Garlic bread, Dinner rolls, Butter"
+            ]
+          },
+          {
+            id: "main-dish",
+            col: "right",
+            icon: "🍽️",
+            featured: false,
+            title: "MAIN DISH",
+            dishes: [
+              "Penne Tomato Sauce",
+              "Pan-fried Pork filleted with ratatouille",
+              "Grilled chicken breast with Gravy sauce and Mix Grilled vegetables",
+              "Baked Potato",
+              "Stir-fried mixed vegetables with oyster sauce",
+              "Stir-fried Chicken with Cashew Nuts",
+              "Steamed rice"
+            ]
+          },
+          {
+            id: "bbq-station",
+            col: "right",
+            icon: "🔥",
+            featured: true,
+            title: "BBQ STATION",
+            dishes: [
+              "Beef Tenderloin • Pork loin • Chicken breast",
+              "White prawn • Calamari • Seabass",
+              "Sauces & Accompaniments: Peppercorn sauce, BBQ sauce, Thai seafood sauce, lemon butter sauce, corn on cob, and condiments",
+              "Served with Condiments: Peppercorn sauce, chili sauce, seafood sauce"
+            ]
+          },
+          {
+            id: "dessert",
+            col: "right",
+            icon: "🍰",
+            featured: false,
+            title: "DESSERT",
+            dishes: [
+              "Cupcakes • Brownie cake",
+              "Assorted Thai dessert",
+              "Seasonal fruits"
+            ]
+          }
+        ]
+      },
+
+      th: {
+        ui: {
+          mainTitle: "งานเฉลิมฉลองคริสต์มาสออร์โธดอกซ์ 2027",
+          subBanner: "กำหนดการและเมนูบุฟเฟต์อาหารค่ำ",
+          venueInfo: "งานเลี้ยงอาหารค่ำ • สระว่ายน้ำ A • 7 มกราคม 2570",
+          countdownHeading: "นับถอยหลังสู่งานเลี้ยงอาหารค่ำออร์โธดอกซ์",
+          countdownTarget: "7 มกราคม 2570 · เวลา 18:00 น. (เวลาประเทศไทย, UTC+7)",
+          days: "วัน",
+          hours: "ชั่วโมง",
+          minutes: "นาที",
+          seconds: "วินาที",
+          celebrateMsg: "✨ ยินดีต้อนรับสู่งานเฉลิมฉลองออร์โธดอกซ์! ✨",
+          tabBoth: "กำหนดการและเมนู",
+          tabAgenda: "🕒 กำหนดการ",
+          tabMenu: "🍽️ เมนูบุฟเฟต์อาหารค่ำ",
+          agendaTitle: "กำหนดการงานออร์โธดอกซ์",
+          agendaSubtitle: "ณ งานเลี้ยงอาหารค่ำ (สระว่ายน้ำ A)",
+          menuTitle: "บุฟเฟต์อาหารค่ำออร์โธดอกซ์",
+          menuSubtitle: "รายการอาหารบุฟเฟต์",
+          tapHelper: "🔍 แตะที่หมวดหมู่อาหารเพื่อขยายดูตัวอักษรขนาดใหญ่",
+          viewLarge: "ขยายดู",
+          highlightTag: "★ ไฮไลต์",
+          footerGreeting: "สุขสันต์วันคริสต์มาสออร์โธดอกซ์ และสวัสดีปีใหม่ 2027",
+          backToTop: "กลับขึ้นด้านบน",
+          closeBtn: "ปิดหน้าต่าง"
+        },
+        agenda: [
+          {
+            time: "18:00 น.",
+            text: "ต้อนรับแขกผู้มีเกียรติเข้าสู่งาน เพลิดเพลินกับดนตรีบรรเลง และเปิดไลน์บุฟเฟต์อาหารค่ำ",
+            highlight: false
+          },
+          {
+            time: "18:30 – 18:45 น.",
+            text: "การแสดงดนตรีสดบนเวที (Live Band)",
+            highlight: true
+          },
+          {
+            time: "19:30 – 19:35 น.",
+            text: "ดนตรีบรรเลงสบายๆ",
+            highlight: false
+          },
+          {
+            time: "19:50 – 20:35 น.",
+            text: "การแสดงดนตรีสดบนเวที (Live Band)",
+            highlight: true
+          },
+          {
+            time: "21:35 น. เป็นต้นไป",
+            text: "เพลิดเพลินกับเครื่องดื่มเฉลิมฉลองค่ำคืนออร์โธดอกซ์",
+            highlight: true
+          }
+        ],
+        menu: [
+          {
+            id: "appetizer",
+            col: "left",
+            icon: "🥗",
+            featured: false,
+            title: "อาหารเรียกน้ำย่อย (APPETIZER)",
+            dishes: [
+              "ปีกไก่ทอดคลุกซอสบาร์บีคิว",
+              "ทาโก้ข้าวโพดกรอบเสิร์ฟพร้อมซัลซ่ามะเขือเทศ",
+              "ยำมะม่วงปลากรอบ",
+              "สลัดบีทรูท • โคลสลอว์",
+              "สลัดบาร์และเครื่องเคียง: กรีนโอ๊ค, เรดโอ๊ค, ผักกาดคอส, ผักกาดแก้ว, แครอท, ข้าวโพดหวาน, หอมใหญ่, มะเขือเทศเชอร์รี, แตงกวา",
+              "น้ำสลัด: น้ำสลัดฝรั่งเศส, เทาซันด์ไอแลนด์, น้ำสลัดอิตาเลียน และเครื่องเคียง"
+            ]
+          },
+          {
+            id: "soup-bread",
+            col: "left",
+            icon: "🥣",
+            featured: false,
+            title: "ซุปและขนมปัง (SOUP & BREAD)",
+            dishes: [
+              "ซุปบอร์ช (ซุปบีทรูทสไตล์รัสเซีย)",
+              "ขนมปังนานาชนิด: ขนมปังกระเทียม, ดินเนอร์โรล, เนยสด"
+            ]
+          },
+          {
+            id: "main-dish",
+            col: "right",
+            icon: "🍽️",
+            featured: false,
+            title: "อาหารจานหลัก (MAIN DISH)",
+            dishes: [
+              "เพนเน่ซอสมะเขือเทศ",
+              "เนื้อหมูสันในจี่กระทะเสิร์ฟพร้อมราตาตุย",
+              "อกไก่ย่างซอสเกรวีและผักย่างรวม",
+              "มันฝรั่งอบ",
+              "ผัดผักรวมน้ำมันหอย",
+              "ไก่ผัดเม็ดมะม่วงหิมพานต์",
+              "ข้าวสวยหอมมะลิ"
+            ]
+          },
+          {
+            id: "bbq-station",
+            col: "right",
+            icon: "🔥",
+            featured: true,
+            title: "สเตชันบาร์บีคิว (BBQ STATION)",
+            dishes: [
+              "เนื้อสันในวัว • หมูสันนอก • อกไก่",
+              "กุ้งขาว • ปลาหมึก • ปลากะพง",
+              "ซอสและเครื่องเคียง: ซอสพริกไทยดำ, ซอสบาร์บีคิว, น้ำจิ้มซีฟู้ดไทย, ซอสเลมอนบัตเตอร์, ข้าวโพดย่าง และเครื่องเคียง",
+              "เสิร์ฟพร้อมน้ำจิ้ม: ซอสพริกไทยดำ, ซอสพริก, น้ำจิ้มซีฟู้ด"
+            ]
+          },
+          {
+            id: "dessert",
+            col: "right",
+            icon: "🍰",
+            featured: false,
+            title: "ของหวาน (DESSERT)",
+            dishes: [
+              "คัพเค้ก • เค้กบราวนี",
+              "ขนมไทยนานาชนิด",
+              "ผลไม้สดตามฤดูกาล"
+            ]
+          }
+        ]
+      },
+
+      ru: {
+        ui: {
+          mainTitle: "ПРАЗДНОВАНИЕ ПРАВОСЛАВНОГО РОЖДЕСТВА 2027",
+          subBanner: "ПРОГРАММА ВЕЧЕРА И ПРАЗДНИЧНЫЙ УЖИН",
+          venueInfo: "ГАЛА-УЖИН • БАССЕЙН A • 7 ЯНВАРЯ 2027",
+          countdownHeading: "ДО НАЧАЛА РОЖДЕСТВЕНСКОГО УЖИНА",
+          countdownTarget: "7 января 2027 · 18:00 (Время Таиланда, UTC+7)",
+          days: "ДНЕЙ",
+          hours: "ЧАСОВ",
+          minutes: "МИН",
+          seconds: "СЕК",
+          celebrateMsg: "✨ Добро пожаловать на Рождественский вечер! ✨",
+          tabBoth: "Программа и меню",
+          tabAgenda: "🕒 Программа",
+          tabMenu: "🍽️ Праздничный буфет",
+          agendaTitle: "ПРОГРАММА ВЕЧЕРА",
+          agendaSubtitle: "НА ГАЛА-УЖИНЕ (БАССЕЙН A)",
+          menuTitle: "РОЖДЕСТВЕНСКИЙ ШВЕДСКИЙ СТОЛ",
+          menuSubtitle: "ВЫБОР БЛЮД БУФЕТА",
+          tapHelper: "🔍 Нажмите на любой раздел, чтобы открыть блюда крупным шрифтом",
+          viewLarge: "Крупно",
+          highlightTag: "★ Главное",
+          footerGreeting: "С Рождеством Христовым и Новым 2027 годом!",
+          backToTop: "Наверх",
+          closeBtn: "Закрыть"
+        },
+        agenda: [
+          {
+            time: "18:00",
+            text: "Встреча гостей под фоновую музыку и открытие праздничного шведского стола",
+            highlight: false
+          },
+          {
+            time: "18:30 – 18:45",
+            text: "Живая музыка на сцене (Live Band)",
+            highlight: true
+          },
+          {
+            time: "19:30 – 19:35",
+            text: "Фоновая музыка",
+            highlight: false
+          },
+          {
+            time: "19:50 – 20:35",
+            text: "Живая музыка на сцене (Live Band)",
+            highlight: true
+          },
+          {
+            time: "21:35 – до поздна",
+            text: "Праздничные напитки в честь Рождественского вечера",
+            highlight: true
+          }
+        ],
+        menu: [
+          {
+            id: "appetizer",
+            col: "left",
+            icon: "🥗",
+            featured: false,
+            title: "ЗАКУСКИ (APPETIZER)",
+            dishes: [
+              "Жареные куриные крылышки в соусе барбекю",
+              "Тако: хрустящие кукурузные тако с томатной сальсой",
+              "Острый тайский салат с манго и хрустящей рыбой",
+              "Свекольный салат • Салат Коул Слоу",
+              "Салат-бар и свежие овощи: салаты грин оак, ред оак, романо, айсберг, морковь, сладкая кукуруза, лук, томаты черри, огурцы",
+              "Заправки: французская заправка, Тысяча островов, итальянская заправка и специи"
+            ]
+          },
+          {
+            id: "soup-bread",
+            col: "left",
+            icon: "🥣",
+            featured: false,
+            title: "СУП И ХЛЕБ (SOUP & BREAD)",
+            dishes: [
+              "Традиционный борщ",
+              "Выбор хлеба: чесночный хлеб, свежие булочки, сливочное масло"
+            ]
+          },
+          {
+            id: "main-dish",
+            col: "right",
+            icon: "🍽️",
+            featured: false,
+            title: "ОСНОВНЫЕ БЛЮДА (MAIN DISH)",
+            dishes: [
+              "Паста пенне в томатном соусе",
+              "Свиная вырезка, обжаренная на сковороде, с рататуем",
+              "Куриная грудка на гриле с соусом грейви и овощами гриль",
+              "Запечённый картофель",
+              "Обжаренные сезонные овощи в устричном соусе",
+              "Курица, обжаренная с орехами кешью",
+              "Отварной рис на пару"
+            ]
+          },
+          {
+            id: "bbq-station",
+            col: "right",
+            icon: "🔥",
+            featured: true,
+            title: "СТАНЦИЯ БАРБЕКЮ (BBQ STATION)",
+            dishes: [
+              "Говяжья вырезка • Свиная корейка • Куриная грудка",
+              "Белые креветки • Кальмары • Сибас",
+              "Соусы и гарниры: перечный соус, соус барбекю, тайский соус для морепродуктов, лимонно-сливочный соус, кукуруза в початках и приправы",
+              "Подаётся с соусами: перечный соус, соус чили, соус для морепродуктов"
+            ]
+          },
+          {
+            id: "dessert",
+            col: "right",
+            icon: "🍰",
+            featured: false,
+            title: "ДЕСЕРТЫ (DESSERT)",
+            dishes: [
+              "Капкейки • Шоколадный брауни",
+              "Ассорти тайских десертов",
+              "Свежие сезонные фрукты"
+            ]
+          }
+        ]
+      },
+
+      zh: {
+        ui: {
+          mainTitle: "2027 东正教圣诞庆典",
+          subBanner: "活动日程与自助晚宴菜单",
+          venueInfo: "圣诞晚宴 • A 泳池 • 2027年1月7日",
+          countdownHeading: "距离东正教圣诞晚宴开始",
+          countdownTarget: "2027年1月7日 · 晚上 6:00（泰国时间 UTC+7）",
+          days: "天",
+          hours: "小时",
+          minutes: "分钟",
+          seconds: "秒",
+          celebrateMsg: "✨ 欢迎参加东正教圣诞庆典晚宴！ ✨",
+          tabBoth: "日程与菜单",
+          tabAgenda: "🕒 活动日程",
+          tabMenu: "🍽️ 自助晚宴菜单",
+          agendaTitle: "东正教圣诞活动日程",
+          agendaSubtitle: "晚宴派对现场（A 泳池）",
+          menuTitle: "东正教圣诞自助晚宴",
+          menuSubtitle: "精选自助餐单",
+          tapHelper: "🔍 点击任意餐台分类，即可大字浏览全部菜品",
+          viewLarge: "大字查看",
+          highlightTag: "★ 亮点",
+          footerGreeting: "祝东正教圣诞快乐，2027新年快乐！",
+          backToTop: "返回顶部",
+          closeBtn: "关闭"
+        },
+        agenda: [
+          {
+            time: "18:00",
+            text: "欢迎莅临派对，欣赏悠扬背景音乐，自助晚宴正式开启",
+            highlight: false
+          },
+          {
+            time: "18:30 – 18:45",
+            text: "现场乐队登台演出 (Live Band)",
+            highlight: true
+          },
+          {
+            time: "19:30 – 19:35",
+            text: "背景音乐",
+            highlight: false
+          },
+          {
+            time: "19:50 – 20:35",
+            text: "现场乐队登台演出 (Live Band)",
+            highlight: true
+          },
+          {
+            time: "21:35 – 深夜",
+            text: "畅享佳酿美酒，欢庆东正教圣诞之夜",
+            highlight: true
+          }
+        ],
+        menu: [
+          {
+            id: "appetizer",
+            col: "left",
+            icon: "🥗",
+            featured: false,
+            title: "精选开胃菜 (APPETIZER)",
+            dishes: [
+              "香炸烧烤酱鸡翅",
+              "墨西哥玉米脆饼配番茄莎莎酱",
+              "香辣芒果脆鱼沙拉",
+              "甜菜根沙拉 • 卷心菜沙拉",
+              "什锦沙拉吧与配料：绿橡叶生菜、红橡叶生菜、罗马生菜、球生菜、胡萝卜、甜玉米、洋葱、圣女果、黄瓜",
+              "沙拉酱：法式沙拉酱、千岛酱、意式油醋汁及各式调味料"
+            ]
+          },
+          {
+            id: "soup-bread",
+            col: "left",
+            icon: "🥣",
+            featured: false,
+            title: "汤品与面包 (SOUP & BREAD)",
+            dishes: [
+              "俄式传统罗宋汤 (Borscht)",
+              "精选面包：蒜蓉面包、餐包、黄油"
+            ]
+          },
+          {
+            id: "main-dish",
+            col: "right",
+            icon: "🍽️",
+            featured: false,
+            title: "热菜主食 (MAIN DISH)",
+            dishes: [
+              "番茄酱通心粉",
+              "香煎猪里脊配法式普罗旺斯炖菜",
+              "炭烤鸡胸肉配肉汁及什锦烤蔬菜",
+              "香烤土豆",
+              "蚝油清炒时蔬",
+              "腰果炒鸡丁",
+              "泰国香米饭"
+            ]
+          },
+          {
+            id: "bbq-station",
+            col: "right",
+            icon: "🔥",
+            featured: true,
+            title: "炭烤烧烤台 (BBQ STATION)",
+            dishes: [
+              "牛里脊 • 猪里脊 • 鸡胸肉",
+              "鲜白虾 • 鱿鱼 • 海鲈鱼",
+              "酱汁与配菜：黑胡椒酱、烧烤酱、泰式海鲜酱、柠檬黄油酱、烤玉米棒及各式配料",
+              "佐餐蘸酱：黑胡椒酱、甜辣酱、海鲜辣酱"
+            ]
+          },
+          {
+            id: "dessert",
+            col: "right",
+            icon: "🍰",
+            featured: false,
+            title: "甜品与水果 (DESSERT)",
+            dishes: [
+              "纸杯蛋糕 • 巧克力布朗尼",
+              "各式泰式传统甜点",
+              "时令新鲜水果"
+            ]
+          }
+        ]
+      }
+    };
+
+    let currentLang = 'en';
+    let currentTab = 'both';
+
+    // 2. RENDER CONTENT
+    function renderPage() {
+      const data = i18n[currentLang];
+
+      // Translate static elements
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (data.ui[key]) el.textContent = data.ui[key];
+      });
+
+      // Render Agenda Items
+      const agendaContainer = document.getElementById('agenda-list');
+      agendaContainer.innerHTML = data.agenda.map(item => `
+        <div class="py-4 flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6">
+          <div class="sm:w-40 shrink-0 font-serif-luxury text-sm sm:text-base font-bold text-[#B22222] tracking-wide">
+            ${item.time}
+          </div>
+          <div class="flex-1 flex flex-wrap items-center gap-2">
+            <span class="text-sm sm:text-base font-medium text-[#0F254A] leading-snug">
+              ${item.text}
+            </span>
+            ${item.highlight ? `
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#B22222]/10 text-[#B22222] border border-[#B22222]/25">
+                ${data.ui.highlightTag}
+              </span>
+            ` : ''}
+          </div>
+        </div>
+      `).join('');
+
+      // Helper for Menu Category Card
+      const buildMenuCard = (cat) => `
+        <article
+          onclick="openModal('${cat.id}')"
+          tabindex="0"
+          role="button"
+          aria-label="${cat.title}"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('${cat.id}');}"
+          class="${cat.featured ? 'bbq-frame' : 'menu-card'} rounded-2xl p-5 sm:p-6 cursor-pointer group transition-all"
+        >
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <h3 class="font-serif-luxury text-base sm:text-lg font-bold tracking-wider text-[#B22222] uppercase flex items-center gap-2">
+              <span class="text-lg not-italic">${cat.icon}</span>
+              <span>${cat.title}</span>
+            </h3>
+            <span class="text-[11px] font-semibold text-[#1B3B6F] bg-[#F2F5FA] border border-[#1B3B6F]/15 px-2.5 py-0.5 rounded-full shrink-0 group-hover:bg-[#0F254A] group-hover:text-white transition-colors">
+              ${data.ui.viewLarge}
+            </span>
+          </div>
+
+          <div class="ornament-divider my-2.5">
+            <span class="diamond-gold"></span>
+          </div>
+
+          <ul class="space-y-2 text-sm sm:text-[15px] leading-relaxed text-[#1A2B48] mt-3">
+            ${cat.dishes.map(dish => `
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#B22222] mt-1.5 text-[8px] shrink-0">◆</span>
+                <span>${dish}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </article>
+      `;
+
+      document.getElementById('menu-col-left').innerHTML = data.menu
+        .filter(c => c.col === 'left')
+        .map(buildMenuCard)
+        .join('');
+
+      document.getElementById('menu-col-right').innerHTML = data.menu
+        .filter(c => c.col === 'right')
+        .map(buildMenuCard)
+        .join('');
+    }
+
+    // 3. LANGUAGE & TAB SWITCHING
+    function setLanguage(lang) {
+      if (!i18n[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      renderPage();
+    }
+
+    function setActiveTab(tab) {
+      currentTab = tab;
+      document.getElementById('tab-both').classList.toggle('active', tab === 'both');
+      document.getElementById('tab-agenda').classList.toggle('active', tab === 'agenda');
+      document.getElementById('tab-menu').classList.toggle('active', tab === 'menu');
+
+      const secAgenda = document.getElementById('section-agenda');
+      const secMenu = document.getElementById('section-menu');
+      const divider = document.getElementById('sections-divider');
+
+      secAgenda.classList.toggle('hidden', tab === 'menu');
+      secMenu.classList.toggle('hidden', tab === 'agenda');
+      divider.classList.toggle('hidden', tab !== 'both');
+    }
+
+    // 4. LARGE PRINT MODAL
+    function openModal(catId) {
+      const cat = i18n[currentLang].menu.find(c => c.id === catId);
+      if (!cat) return;
+
+      document.getElementById('modal-icon').textContent = cat.icon;
+      document.getElementById('modal-title').textContent = cat.title;
+      document.getElementById('modal-dishes').innerHTML = cat.dishes.map(dish => `
+        <li class="flex items-start gap-3 pb-3 border-b border-[#C9A24B]/25 last:border-b-0">
+          <span class="text-[#B22222] mt-1.5 text-xs shrink-0">◆</span>
+          <span>${dish}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('menu-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('menu-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function handleModalBackdrop(e) {
+      if (e.target.id === 'menu-modal') closeModal();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // 5. LIVE COUNTDOWN TO 7 JANUARY 2027, 18:00:00 (UTC+7)
+    const targetTimestamp = new Date('2027-01-07T18:00:00+07:00').getTime();
+
+    function updateCountdown() {
+      const diff = targetTimestamp - Date.now();
+      if (diff <= 0) {
+        document.getElementById('countdown-grid').classList.add('hidden');
+        document.getElementById('countdown-celebrate').classList.remove('hidden');
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    // 6. GENTLE SNOWFLAKES & GOLDEN SPARKLES CANVAS ANIMATION
+    function initSnowflakes() {
+      const canvas = document.getElementById('snow-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w, h, flakes;
+
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        const count = Math.min(55, Math.floor((w * h) / 18000));
+        flakes = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: Math.random() * 2.6 + 1,
+          vy: Math.random() * 0.65 + 0.25,
+          vx: (Math.random() - 0.5) * 0.35,
+          alpha: Math.random() * 0.65 + 0.25,
+          isGold: Math.random() > 0.78
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        for (const f of flakes) {
+          f.y += f.vy;
+          f.x += f.vx;
+
+          if (f.y > h + 8) {
+            f.y = -8;
+            f.x = Math.random() * w;
+          }
+          if (f.x < -8) f.x = w + 8;
+          if (f.x > w + 8) f.x = -8;
+
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = f.isGold
+            ? `rgba(228, 201, 131, ${f.alpha})`
+            : `rgba(255, 255, 255, ${f.alpha})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(draw);
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+      draw();
+    }
+
+    // Initialize App on Window Load
+    window.onload = function () {
+      setLanguage('en');
+      setActiveTab('both');
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+      initSnowflakes();
+    };
+  </script>
+</body>
+</html>
