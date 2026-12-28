@@ -197,20 +197,66 @@
 
       <!-- ==================== HEADER ==================== -->
       <header class="text-center mb-8">
-        <!-- Minimal Gold Star / Floral Ornament SVG -->
-        <div class="flex justify-center mb-2.5" aria-hidden="true">
-          <svg class="w-9 h-9 text-[#C9A24B]" viewBox="0 0 48 48" fill="none">
-            <path d="M24 4L27.5 18.5L42 22L27.5 25.5L24 40L20.5 25.5L6 22L20.5 18.5L24 4Z" fill="currentColor" opacity="0.22"/>
-            <path d="M24 6L26.8 19.2L40 22L26.8 24.8L24 38L21.2 24.8L8 22L21.2 19.2L24 6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-            <circle cx="24" cy="22" r="2.5" fill="#B22222"/>
-          </svg>
-        </div>
+        <!-- Chanalai Garden Resort Logo (Image with Faithful Inline SVG Fallback) -->
+        <div class="flex justify-center mb-5">
+          <img
+            src="Logo Garden - Copy.jpg"
+            alt="Chanalai Garden Resort"
+            class="resort-logo w-[180px] sm:w-[220px] h-auto mx-auto block rounded-sm shadow-sm"
+            onerror="this.style.display='none'; document.getElementById('logo-svg-fallback').classList.remove('hidden');"
+          />
 
-        <!-- Clean Typographic Brand Header -->
-        <p class="font-serif-luxury text-xs sm:text-sm font-bold tracking-[0.28em] text-[#1B3B6F] uppercase">
-          CHANALAI GARDEN RESORT
-        </p>
-        <div class="w-24 h-[1px] bg-[#C9A24B] mx-auto my-2.5"></div>
+          <!-- Faithful Inline SVG Fallback of Chanalai Garden Resort Logo -->
+          <div id="logo-svg-fallback" class="hidden w-[180px] sm:w-[220px] mx-auto" role="img" aria-label="Chanalai Garden Resort">
+            <svg viewBox="0 0 360 212" class="w-full h-auto block shadow-sm" xmlns="http://www.w3.org/2000/svg">
+              <!-- White Background & Dark Green Outer Border -->
+              <rect x="2" y="2" width="356" height="208" fill="#FFFFFF" stroke="#006837" stroke-width="3.5" />
+
+              <!-- Green Swirling 8-Petal Flower Icon -->
+              <g transform="translate(180, 56)" fill="none" stroke="#006837" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="0" cy="0" r="3.2" fill="#006837" stroke="none" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(45)" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(90)" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(135)" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(180)" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(225)" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(270)" />
+                <path d="M0 -6 C-6 -14, -4 -22, 2 -25 C7 -18, 6 -10, 0 -6 Z" transform="rotate(315)" />
+              </g>
+
+              <!-- Spaced Serif "C H A N A L A I" -->
+              <text
+                x="180"
+                y="108"
+                text-anchor="middle"
+                fill="#006837"
+                font-family="'Cinzel', 'Playfair Display', Georgia, serif"
+                font-size="16"
+                font-weight="600"
+                letter-spacing="9"
+              >CHANALAI</text>
+
+              <!-- Top Green Horizontal Line -->
+              <line x1="34" y1="124" x2="326" y2="124" stroke="#006837" stroke-width="2.2" />
+
+              <!-- Bold Serif "Garden Resort" -->
+              <text
+                x="180"
+                y="160"
+                text-anchor="middle"
+                fill="#006837"
+                font-family="'Playfair Display', Georgia, serif"
+                font-size="38"
+                font-weight="700"
+                letter-spacing="1.5"
+              >Garden Resort</text>
+
+              <!-- Bottom Green Horizontal Line -->
+              <line x1="34" y1="175" x2="326" y2="175" stroke="#006837" stroke-width="2.2" />
+            </svg>
+          </div>
+        </div>
 
         <!-- Main Title -->
         <h1 data-i18n="mainTitle" class="font-serif-luxury text-2xl sm:text-4xl md:text-[42px] font-extrabold tracking-wide text-[#0F254A] leading-tight mt-2">
